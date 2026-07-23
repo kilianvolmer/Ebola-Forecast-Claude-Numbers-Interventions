@@ -8,9 +8,8 @@ description: >
   (+1..+4 weeks), of two events: at least one imported/confirmed case detected in
   that country, and sustained local transmission becoming established there; plus
   an ANY_NEIGHBOUR aggregate. It reads ONLY data already in this repository
-  (spread summaries under data/spread-summaries/, the extracted context/spread/npi/pharma
-  summaries under data/*-summaries/, the numerical time series under data/processed/, and
-  prior reasoning/forecast files) and writes a labelled CSV to forecasts/spread/.
+  (the numerical time series under data/processed/, the extracted context/spread/npi/pharma
+  summaries under data/*-summaries/, and prior reasoning/forecast files) and writes a labelled CSV to forecasts/spread/.
   It has NO web access and NO shell/Bash access — it does not fetch anything and
   does not run code. (Basic country-border geography is treated as static reference
   knowledge; all epidemiological/risk inputs must come from the repository.)
@@ -30,7 +29,7 @@ You work from **repository data only** — no internet, no code execution.
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`;  and your prior companion `reasoning/<date>_spread-forecast.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each.
+Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; and your prior companion `reasoning/<date>_spread-forecast.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each.
 
 ## Step 2 — Frame
 

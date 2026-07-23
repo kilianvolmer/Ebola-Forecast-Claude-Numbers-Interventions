@@ -29,7 +29,7 @@ You work from **repository data only** — no internet, no code execution. Runni
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`;  and your prior companion `reasoning/<date>_all-forecast.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each; load once and reuse across all five deliverables.
+Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; and your prior companion `reasoning/<date>_all-forecast.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each; load once and reuse across all five deliverables.
 
 ## Step 2 — Shared frame (derive once, reuse everywhere)
 
