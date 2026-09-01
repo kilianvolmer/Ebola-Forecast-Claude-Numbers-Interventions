@@ -167,7 +167,7 @@ This is the sharpest operational deterioration of the round.
 ### 3.9 Detection quality: alert volume up sharply, contact follow-up oscillating around threshold
 
 - Alerts rose steeply after the anchor week: **2,026 (26 Aug), 2,033 (27 Aug), 2,025 (28 Aug), 1,830 (29 Aug), 1,628 (30 Aug)** against 1,164 on 22 August — a near-doubling. But **on 29 and 30 August alerts came from only five of the six affected provinces**, so the national totals are again incomplete.
-- **National contact follow-up:** 8x.3% on 26 Aug (below the 85% threshold), 8x.3% on 27 Aug (above), 8x.4% on 28 Aug (close), 8x.4% on 29 Aug (below), **8x.3% on 30 Aug (above)** — oscillating around the threshold rather than consolidating, with 21,002 of 24,330 contacts seen on the anchor day.
+- **National contact follow-up** oscillated around the 85% threshold rather than consolidating above it: **22,091 of 26,850 contacts seen on 26 August (82.3%, below threshold)**, 24,769 of 28,372 on 27 August (87.3%, above), 21,109 of 25,015 on 28 August (84.4%, close), 18,520 of 22,463 on 29 August (82.4%, below) and **21,002 of 24,330 on 30 August (86.3%, above)**.
 - Case-management load is rising again: **896 suspected cases in isolation on 28 August**, the highest in the series (730 on 15 Aug, 808 on 22 Aug), with bed capacity exceeded in North Kivu (107%) on 28 August and **20 refusals of isolation recorded in Ituri on 30 August**.
 - This cuts two ways and is priced accordingly: better detection **raises** P(*observed* importation) for a given true arrival rate, but it also **lowers** the residual undetected-arrival pool that drives `local_transmission`.
 
