@@ -1,0 +1,7 @@
+forecast_date,anchor_date,country,metric,quantity,median,lo50,hi50,lo90,hi90
+2026-09-01,2026-08-30,DRC,cases,reporting_rate,0.570,0.485,0.655,0.360,0.775
+2026-09-01,2026-08-30,DRC,cases,underreporting_rate,0.430,0.345,0.515,0.225,0.640
+2026-09-01,2026-08-30,DRC,cases,underreporting_factor,1.75,1.53,2.06,1.29,2.78
+2026-09-01,2026-08-30,DRC,deaths,reporting_rate,0.700,0.615,0.775,0.485,0.870
+2026-09-01,2026-08-30,DRC,deaths,underreporting_rate,0.300,0.225,0.385,0.130,0.515
+2026-09-01,2026-08-30,DRC,deaths,underreporting_factor,1.43,1.29,1.63,1.15,2.06
