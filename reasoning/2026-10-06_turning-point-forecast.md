@@ -16,7 +16,7 @@ predictions to be read off.
 > **Headline change from last round — the decline has reversed.** Last round I called an established,
 > laboratory-corroborated, two-week, broad-based decline and cut `reacceleration` to 0.15 for cases at +1.
 > **The curve bottomed in the week I wrote that and has risen every day since.** The trailing 7-day case total
-> fell to **375 on 25 September**, the lowest of the outbreak since mid-August, and has since run
+> fell to **375 on 25 September**, the lowest since mid-August, and has since run
 > **395 → 383 → 398 → 404 → 410 → 430 → 453 (2 October)**; the trailing 7-day death total fell to **176 on
 > 25 September** and has since run **202 → 192 → 195 → 203 → 219 → 209 → 228**. Monday–Friday like-for-like,
 > confirmations rose **256 → 326 (+27.3%)** while **samples analysed fell 6.1%**, so national positivity rose
@@ -78,10 +78,10 @@ Friday and 28 September a Monday, consistent with the Sunday week-endings used t
 
 | horizon | horizon_date | days_from_anchor (from 2026-10-02) | ISO week ending |
 |---|---|---|---|
-| +1 | 2026-10-11 | 2 Oct → 31 Oct is 29 d; 2 Oct → 11 Oct = **9** | W41, 5–11 Oct |
+| +1 | 2026-10-11 | **9** | W41, 5–11 Oct |
 | +2 | 2026-10-18 | **16** | W42, 12–18 Oct |
 | +3 | 2026-10-25 | **23** | W43, 19–25 Oct |
-| +4 | 2026-11-01 | 29 + 1 = **30** | W44, 26 Oct – 1 Nov |
+| +4 | 2026-11-01 | 2 Oct → 31 Oct = 29 d, + 1 = **30** | W44, 26 Oct – 1 Nov |
 
 ### 2.2 Six-way reconciliation — exact on every one of the last six days
 
@@ -187,9 +187,10 @@ the sensitivity is given in §9.
 | 2 weeks (475 → 455) | 0.95789 | −0.043011 | −0.003072 | halving 225.6 d | **0.96** |
 | 3 weeks (572 → 455) | 0.79545 | −0.228841 | −0.010897 | halving 63.6 d | **0.86** |
 | 4 weeks (586 → 455) | 0.77645 | −0.253021 | −0.009036 | halving 76.7 d | **0.88** |
-| 14-day non-overlapping (1,010 → 770) | 0.76238 | −0.271304 | −0.019379 | halving 35.8 d | **0.76** |
+| 14-day non-overlapping (1,092 → 828) | 0.75824 | −0.276755 | −0.019768 | halving 35.1 d | **0.76** |
 
-(14-day windows: 5–18 Sep = 7,614 − 6,604 = **1,010**; 19 Sep – 2 Oct = 8,442 − 7,672 = **770**.)
+(14-day windows, both fully observed: 5–18 Sep = 7,614 − 6,522 = **1,092**; 19 Sep – 2 Oct = 8,442 − 7,614 =
+**828**.)
 
 **Read: this is a V-shaped reversal.** The one-week view is decisively above 1 (Rt proxy 1.41–1.62); the
 two-week view sits almost exactly at 1 (0.96); the three- and four-week views are still below 1 (0.86–0.88).
@@ -262,10 +263,10 @@ underlying change. North Kivu's positivity has now run **24.40% (7–10 Sep) →
 21–26 Sep) → 17.97%**.
 
 **The residual qualification, which now works downward rather than upward.** National throughput at 391/day is
-6% below the previous week and 26% below the 474–452 peak days of 30 September and 1 October. If throughput
-simply returned to ~420/day at the current 16.7% yield, the reported total would rise a further ~7% with no
-change in transmission at all. The *reported* curve therefore has room to rise for detection reasons on top of
-the genuine rise — which is one reason `reacceleration` is 0.21 and not lower.
+6% below the previous week and well below the 474 and 452 recorded on 30 September and 1 October. If
+throughput simply returned to ~420/day at the current 16.7% yield, the reported total would rise a further
+~7% with no change in transmission at all. The *reported* curve therefore has room to rise for detection
+reasons on top of the genuine rise — which is one reason `reacceleration` is 0.21 and not lower.
 
 ### 3.5 Corroborating non-laboratory indicators
 
@@ -439,7 +440,7 @@ at the horizon week**; paths that rise then fall back, or fall then rebound, net
   Sud Ubangi or urban (Goma, Kisangani) breakout; or an eighth province.
 
 **What would *not* count.** Re-attribution of deaths between health zones inside an unchanged national total is
-an artifact, not a regime change. Nor is the 1-day file supersession of §2.3.
+an artifact, not a regime change. Nor is the one-day file supersession of §2.3.
 
 ### 5.1 Central mixture projection (sanity check on the bands)
 
@@ -447,7 +448,8 @@ Apportioning W40 ≈ 455 by observed 28 Sep – 2 Oct shares — Ituri 263, Nort
 and applying weekly factors to get W41:
 
 * *Central (A)* — Ituri ×1.15, North Kivu ×1.30, Haut-Uélé ×1.00, Tshopo ×1.00 → 302 + 211 + 24 + 6 = **543**,
-  ratio **1.19**: `continued_trend`. Iterating gives 648 at +2, 774 at +3, 925 at +4.
+  ratio **1.19**: `continued_trend`. Iterating the same ×1.19 gives **646** at +2, **769** at +3 and **915**
+  at +4.
 * *Stall (B)* — Ituri ×0.95, North Kivu ×1.10, others ×1.00 → 250 + 178 + 30 = **458**, ratio **1.01**:
   `plateau`.
 * *Peak and decline (C)* — Ituri ×0.80, North Kivu ×0.85, Haut-Uélé ×0.85, Tshopo ×0.85 → 210 + 138 + 20 + 5 =
@@ -588,7 +590,7 @@ seven days are observed and the weekend cannot plausibly change the verdict.
   (ii) **Mandima and the Ituri periphery**: 36 cases in five days from a zone that ran 1–5/day a fortnight ago,
   with 10–27 bodies a day unswabbed there for want of inputs and teams. (iii) **A laboratory-throughput
   recovery** from 391 to ~450/day at 16.7% yield — worth ~+7% on the reported total as pure detection
-  catch-up. (iv) **New foci**: Tshopo (where confirmed cases have twice left a treatment centre without
+  catch-up. (iv) **New foci**: Tshopo (where confirmed cases have left a treatment centre without
   authorisation), Bas-Uélé (still no standards-compliant centre and no ambulance), Sud Ubangi, or an urban
   breakout. It eases only slightly with horizon because these mechanisms do not expire.
 * **`peak_decline` climbs 0.10 → 0.26 and ties `continued_trend` at +4.** It is deliberately low at +1: a
@@ -626,7 +628,7 @@ seven days are observed and the weekend cannot plausibly change the verdict.
   a day at Mandima and elsewhere, no hygiene or IPC kit at all was supplied in Ituri on 1–2 October, and burial
   teams in five Ituri zones lack transport. A backlog of unswabbed community deaths that is later cleared
   produces a step in the reported death curve with no change in mortality — exactly the shape of 26 September
-  (49 deaths) and 2 October (38 deaths, 16 of them in treatment centres, the highest facility count of the
+  (49 deaths) and of 2 October (38 deaths, 16 of them in treatment centres, the highest facility count of the
   week).
 * **`peak_decline` 0.10 → 0.26.** Supported by flat facility deaths (−2.0%), flat crude case fatality
   (48.36% → 48.33%, so nothing in the rise is a lethality artifact), the three- and four-week Rt proxies of
