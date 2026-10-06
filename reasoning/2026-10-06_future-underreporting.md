@@ -358,7 +358,7 @@ the *frequency* of breaches is a little better; neither is enough to move `π_ca
      1 Oct : 128 of 514 (24.9%)
      2 Oct : 115 of 405 (28.4%)
     and 28 of 36, 19 of 24 and 22 of 38 of those days' confirmed deaths were community deaths found by post-mortem
-    swab rather than deaths inside a treatment centre.
+    swab rather than deaths inside treatment centres.
 
 Roughly **one validated suspect in four is a corpse**. This is direct evidence that detection is still happening very
 late in the illness for a large share of the cohort, and it is the datum that keeps the case delay distribution long
@@ -802,13 +802,16 @@ in quadrature, separately on each side of the median: with `σ = ln(ratio)/1.645
     σ(U_deaths) : down ln(0.780/0.650)/1.645 = 0.182322/1.645 = 0.11083 ;
                   up   ln(0.885/0.780)/1.645 = 0.126294/1.645 = 0.07678
 
-Worked example, **case `late_+1`**: median 0.931 × 0.3201 = 0.2980;
-σ_down(c1) = ln(0.3201/0.190)/1.645 = 0.521610/1.645 = 0.29709 … (rounded 0.31709 in the working below after the
-exact ratio 1.684737), σ_up(c1) = ln(0.485/0.3201)/1.645 = 0.415515/1.645 = 0.25259;
-σ_down(late) = √(0.05892² + 0.31709²) = √0.104017 = 0.30252 → ×1.645 = 0.53054;
-lo90 = 0.2980 · e^(−0.53054) = 0.2980 × 0.58828 = **0.175**;
-hi90 = 0.2980 · e^(+1.645×0.25401) = 0.2980 × 1.51870 = **0.453**.
-The same two lines are run for every quantity; the resulting (median, lo90, hi90) triples are:
+Worked example, **case `late_+1`**: median 0.931 × 0.3201 = 0.2980.
+
+    σ_down(c1)   = ln(0.3201/0.190)/1.645  = ln(1.684737)/1.645 = 0.521610/1.645 = 0.31709
+    σ_up(c1)     = ln(0.485/0.3201)/1.645  = ln(1.515151)/1.645 = 0.415515/1.645 = 0.25259
+    σ_down(late) = √(0.05892² + 0.31709²)  = √(0.003472 + 0.100546) = √0.104018 = 0.32252
+    σ_up(late)   = √(0.02682² + 0.25259²)  = √(0.000719 + 0.063802) = √0.064521 = 0.25401
+    lo90 = 0.2980 · e^(−1.645 × 0.32252) = 0.2980 · e^(−0.53054) = 0.2980 × 0.58828 = **0.175**
+    hi90 = 0.2980 · e^(+1.645 × 0.25401) = 0.2980 · e^(+0.41785) = 0.2980 × 1.51870 = **0.453**
+
+The same four lines are run for every quantity; the resulting (median, lo90, hi90) triples are:
 
 | metric | quantity | lo90 | median | hi90 |
 |---|---|---|---|---|
